@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "482807016272",
+    "project_id": "project-summit-registration",
+    "storage_bucket": "project-summit-registration.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482807016272:android:095b285cf36e53bb7dda55",
+        "android_client_info": {
+          "package_name": "com.actionbehaviorcompany.actioncitylimits"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "482807016272-plj47ml38rh3j1n0jpm8obg5c65g08gq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.actionbehaviorcompany.actioncitylimits",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "482807016272-u2tr9lpvgogjsmai45tehd1vv0834j26.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXAtShB4F5u0j69q6cO6Rdveu8LWJ2ADo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "482807016272-u2tr9lpvgogjsmai45tehd1vv0834j26.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "482807016272-3rrsjkfpogb7bk9a6p5lb948f4ljun4v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.actionbehaviorcompany.actioncitylimits"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
